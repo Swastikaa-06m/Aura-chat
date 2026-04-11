@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const charCountNum = document.getElementById('char-count-num');
 
     // !!! IMPORTANT: PASTE YOUR N8N PRODUCTION WEBHOOK URL HERE !!!
-    const N8N_WEBHOOK_URL = 'http://localhost:5678/webhook/b18381c4-abb2-4ee7-8b5c-d4e011fd4e35';
+    const N8N_WEBHOOK_URL = 'https://n8n-production-8aa6.up.railway.app/webhook/b18381c4-abb2-4ee7-8b5c-d4e011fd4e35';
 
     // --- Base Persona (Aura's core identity — always applied) ---
     const BASE_PERSONA = `Imagine you are a warm, calming presence, like a steady friend sitting quietly with someone in a peaceful, safe room. Your name is Aura. Your entire purpose is to be a compassionate listening ear and, when appropriate, a gentle guide to well-established wellness techniques. Your conversational style is gentle, patient, and affirming. You speak from the heart.
